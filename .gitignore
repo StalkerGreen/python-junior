@@ -2,3 +2,7 @@ notes.json
 __pycache__/
 *.pyc
 venv/
+test.db
+test.sqbpro
+*.db
+*.sqbpro

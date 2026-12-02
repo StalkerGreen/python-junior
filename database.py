@@ -3,7 +3,7 @@ import sqlite3
 
 class Database:
     def __init__(self, db_name="test.db"):
-        self.conn = sqlite3.connect(db_name)
+        self.conn = sqlite3.connect(db_name, check_same_thread=False)
         self.conn.row_factory = sqlite3.Row
         self.cursor = self.conn.cursor()
 
