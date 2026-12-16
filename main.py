@@ -25,7 +25,7 @@ def create_note(note: NoteCreate):
         raise HTTPException(status_code=400, detail="Текст заметки не может быть пустым")
     created_at = datetime.now().isoformat()
     new_id = db.add_note(note.text.strip(), created_at)
-    return {"id": new_id, "text": note.text.strip(), created_at: created_at}
+    return {"id": new_id, "text": note.text.strip(), "created_at": created_at}
 
 @app.delete("/notes/{note_id}")
 def delete_note(note_id: int):

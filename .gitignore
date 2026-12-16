@@ -6,3 +6,5 @@ test.db
 test.sqbpro
 *.db
 *.sqbpro
+.pytest_cache/
+*.pyc
